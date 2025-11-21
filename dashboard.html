@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Dashboard</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="reports.html">AI Reports</a>
+</nav>
+
+<section>
+    <h2>Sales Overview</h2>
+
+    <p>Total Sales Today: <strong id="sales-today">0 QAR</strong></p>
+    <p>Total Items Sold: <strong id="items-sold">0</strong></p>
+
+    <button onclick="addSale()">Add Sale</button>
+
+    <canvas id="chart" width="400" height="150"></canvas>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="dashboard.js"></script>
+
+<script>
+    if (localStorage.getItem("loggedIn") !== "yes") {
+        window.location.href = "login.html";
+    }
+</script>
+
+</body>
+</html>

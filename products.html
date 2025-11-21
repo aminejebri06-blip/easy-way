@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products – Easy Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO صغير -->
+<header class="page-hero">
+  <div class="hero-overlay">
+    <h1>Products</h1>
+    <p>Manage your inventory efficiently</p>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="main-nav">
+  <a href="index.html">Home</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="products.html">Products</a>
+  <a href="reports.html">Reports</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- CONTENT -->
+<section class="products-section">
+  <div class="product-form">
+    <h2>Add New Product</h2>
+    <input id="pname" type="text" placeholder="Product Name">
+    <input id="pqty" type="number" placeholder="Quantity">
+    <input id="pprice" type="number" placeholder="Price">
+    <button onclick="addProduct()" class="product-btn">Add Product</button>
+  </div>
+
+  <div class="product-list">
+    <h2>Product List</h2>
+    <div id="products-container"></div>
+  </div>
+</section>
+
+<script src="products.js"></script>
+</body>
+</html>

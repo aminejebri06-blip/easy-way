@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Reports</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>AI Daily Report</h1>
+</header>
+
+<nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="products.html">Products</a>
+</nav>
+
+<section>
+    <button onclick="generateReport()">Generate Report</button>
+
+    <p id="report" style="margin-top:20px;"></p>
+</section>
+
+<script>
+function generateReport() {
+    let products = JSON.parse(localStorage.getItem("products") || "[]");
+    let sales = localStorage.getItem("salesToday") || 0;
+
+    document.getElementById("report").textContent =
+        "Summary: You have " + products.length + 
+        " products, and today's total sales are " + sales + " QAR.";
+}
+</script>
+
+</body>
+</html>
